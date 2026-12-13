@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  background: #e4f9f5;
+  color: #43adad;
+  text-align: center;
+}
+.sky {
+  position: relative;
+  min-height: max(450px, 100svh);
+  max-width: 1560px;
+  margin: 0 auto;
+}
+h1, p {
+  position: absolute;
+  width: 100%;
+  margin: 0;
+}
+h1 {
+  top: 20%;
+  font: bold min(16vw, 13svh, 104px)/1.3 Sacramento, cursive;
+}
+p {
+  top: 42%;
+  font: 400 min(7vw, 5.5svh, 44px)/1.2 Montserrat, sans-serif;
+}
+span { text-decoration: underline; }
+.cloud {
+  position: absolute;
+  width: min(21vw, 19svh, 150px);
+}
+.cloud-top { right: 20%; top: 5%; }
+.cloud-bottom { left: 16%; top: 56%; }
+.mountain {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(96vw, 76svh, 598px);
+}
+@media (max-aspect-ratio: 3/4) {
+  h1 { top: 25%; }
+  .cloud-top { right: 10%; top: 10%; }
+  .cloud-bottom { left: 8%; }
+}
